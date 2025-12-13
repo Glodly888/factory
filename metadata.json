@@ -1,0 +1,7 @@
+{
+  "name": "移动工单系统",
+  "description": "面向设备箱生产企业的移动端工单全流程管理工具，连接销售、生产与库存。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

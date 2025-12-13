@@ -1,0 +1,90 @@
+[
+  {
+    "id": "p1",
+    "name": "螺丝 M3",
+    "category": "PARTS",
+    "stock": 58906,
+    "unit": "个"
+  },
+  {
+    "id": "p2",
+    "name": "螺丝 M5",
+    "category": "PARTS",
+    "stock": 0,
+    "unit": "个"
+  },
+  {
+    "id": "p3",
+    "name": "螺丝 M6",
+    "category": "PARTS",
+    "stock": 400,
+    "unit": "个"
+  },
+  {
+    "id": "p4",
+    "name": "线束",
+    "category": "PARTS",
+    "stock": 90,
+    "unit": "套"
+  },
+  {
+    "id": "p5",
+    "name": "3*2接线座",
+    "category": "PARTS",
+    "stock": 40,
+    "unit": "个"
+  },
+  {
+    "id": "e1",
+    "name": "空开",
+    "category": "EQUIPMENT",
+    "model": "63A",
+    "stock": 10,
+    "unit": "个"
+  },
+  {
+    "id": "e2",
+    "name": "防雷器",
+    "category": "EQUIPMENT",
+    "model": "40kA",
+    "stock": 0,
+    "unit": "个"
+  },
+  {
+    "id": "e3",
+    "name": "嵌入式插座",
+    "category": "EQUIPMENT",
+    "stock": 30,
+    "unit": "个"
+  },
+  {
+    "id": "e4",
+    "name": "模数插座",
+    "category": "EQUIPMENT",
+    "stock": 30,
+    "unit": "个"
+  },
+  {
+    "id": "e5",
+    "name": "交换机8口千兆",
+    "category": "EQUIPMENT",
+    "model": "Ind-Switch-8G",
+    "stock": 10,
+    "unit": "台"
+  },
+  {
+    "id": "e6",
+    "name": "电源12V*8.5A",
+    "category": "EQUIPMENT",
+    "model": "100W",
+    "stock": 9966,
+    "unit": "台"
+  },
+  {
+    "id": "e7",
+    "name": "电子锁+蓝牙模块",
+    "category": "EQUIPMENT",
+    "stock": 50,
+    "unit": "套"
+  }
+]

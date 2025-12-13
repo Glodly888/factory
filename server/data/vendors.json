@@ -1,0 +1,28 @@
+[
+  {
+    "id": "v1765235141156",
+    "name": "回撤",
+    "type": "PROCESSING"
+  },
+  {
+    "id": "v1",
+    "name": "东昌钣金厂",
+    "type": "PROCESSING",
+    "contact": "刘工",
+    "phone": "13800000001"
+  },
+  {
+    "id": "v2",
+    "name": "汇胜机加工",
+    "type": "PROCESSING",
+    "contact": "王工",
+    "phone": "13800000002"
+  },
+  {
+    "id": "v3",
+    "name": "锐锋五金",
+    "type": "PROCESSING",
+    "contact": "赵工",
+    "phone": "13800000003"
+  }
+]

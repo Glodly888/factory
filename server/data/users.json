@@ -1,0 +1,17 @@
+[
+  {
+    "id": "u1",
+    "name": "张三 (销售)",
+    "role": "SALES"
+  },
+  {
+    "id": "u2",
+    "name": "李四 (生产经理)",
+    "role": "PRODUCTION"
+  },
+  {
+    "id": "u3",
+    "name": "王五 (管理员)",
+    "role": "ADMIN"
+  }
+]

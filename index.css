@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F8F9FA;
+    -webkit-tap-highlight-color: transparent;
+  }
+  #root {
+    background-color: #F8F9FA;
+    min-height: 100vh;
+  }
+}
+
+/* Primary color fallbacks in case Tailwind config isn't loaded */
+:root { 
+  --color-primary: #2A65CC; 
+  --color-primary-dark: #1e4b99; 
+}
+.bg-primary { background-color: var(--color-primary) !important; }
+.text-primary { color: var(--color-primary) !important; }
+.hover\:bg-primary-dark:hover { background-color: var(--color-primary-dark) !important; }
+.focus\:border-primary:focus { border-color: var(--color-primary) !important; }
+.focus\:ring-primary:focus { box-shadow: 0 0 0 1px var(--color-primary) !important; }

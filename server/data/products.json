@@ -1,0 +1,193 @@
+[
+  {
+    "id": "pt1764740609744",
+    "model": "DBX304050-ks",
+    "width": 30,
+    "height": 40,
+    "depth": 70,
+    "material": "镀锌钢板",
+    "thickness": 1.2,
+    "processingItems": [
+      {
+        "name": "外箱",
+        "quantity": 1
+      },
+      {
+        "name": "内箱",
+        "quantity": 1
+      },
+      {
+        "name": "接线端子",
+        "quantity": 1
+      },
+      {
+        "name": "隔板",
+        "quantity": 2
+      },
+      {
+        "name": "挂耳",
+        "quantity": 2
+      },
+      {
+        "name": "光纤支架",
+        "quantity": 1
+      }
+    ],
+    "bomItems": [
+      {
+        "itemId": "p1",
+        "quantity": 6
+      },
+      {
+        "itemId": "e6",
+        "quantity": 1
+      },
+      {
+        "itemId": "inv1765287470643",
+        "quantity": 4
+      },
+      {
+        "itemId": "inv1765287509608",
+        "quantity": 4
+      },
+      {
+        "itemId": "inv1765287532043",
+        "quantity": 4
+      },
+      {
+        "itemId": "inv1765287557175",
+        "quantity": 2
+      },
+      {
+        "itemId": "p4",
+        "quantity": 1
+      },
+      {
+        "itemId": "inv1765287609210",
+        "quantity": 1
+      },
+      {
+        "itemId": "e1",
+        "quantity": 1
+      },
+      {
+        "itemId": "e2",
+        "quantity": 1
+      },
+      {
+        "itemId": "e3",
+        "quantity": 5
+      },
+      {
+        "itemId": "p5",
+        "quantity": 1
+      },
+      {
+        "itemId": "p2",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "pt1",
+    "model": "DBX504030-LS",
+    "width": 500,
+    "height": 400,
+    "depth": 300,
+    "material": "镀锌钢板",
+    "thickness": 1.2,
+    "processingItems": [
+      {
+        "name": "外箱",
+        "quantity": 1
+      },
+      {
+        "name": "内箱或前置面板",
+        "quantity": 1
+      },
+      {
+        "name": "立柱",
+        "quantity": 2
+      },
+      {
+        "name": "挂耳",
+        "quantity": 2
+      },
+      {
+        "name": "隔板",
+        "quantity": 1
+      },
+      {
+        "name": "背梁",
+        "quantity": 2
+      },
+      {
+        "name": "接线端子",
+        "quantity": 1
+      },
+      {
+        "name": "光纤支架",
+        "quantity": 1
+      }
+    ],
+    "bomItems": [
+      {
+        "itemId": "p1",
+        "quantity": 4
+      },
+      {
+        "itemId": "p2",
+        "quantity": 4
+      },
+      {
+        "itemId": "p3",
+        "quantity": 10
+      },
+      {
+        "itemId": "p4",
+        "quantity": 1
+      },
+      {
+        "itemId": "p5",
+        "quantity": 1
+      },
+      {
+        "itemId": "e1",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "pt2",
+    "model": "DBX605040-SS",
+    "width": 600,
+    "height": 500,
+    "depth": 400,
+    "material": "不锈钢",
+    "thickness": 1.5,
+    "processingItems": [
+      {
+        "name": "外箱",
+        "quantity": 1
+      },
+      {
+        "name": "立柱",
+        "quantity": 4
+      },
+      {
+        "name": "隔板",
+        "quantity": 2
+      }
+    ],
+    "bomItems": [
+      {
+        "itemId": "p2",
+        "quantity": 8
+      },
+      {
+        "itemId": "e2",
+        "quantity": 1
+      }
+    ]
+  }
+]
